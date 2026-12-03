@@ -1,5 +1,131 @@
 [
   {
+    "numero": 61,
+    "label": "Achado #61",
+    "nome": "Notebook Acer Aspire Go 15 Core i3 13ª Geração 8GB 256GB SSD",
+    "preco": "R$ 3.032,10",
+    "link": "https://meli.la/1w3uZ5B",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_692920-MLA100061644521_122025-F.jpg",
+    "postado_em": "2026-12-10 19:00"
+  },
+  {
+    "numero": 60,
+    "label": "Achado #60",
+    "nome": "Celular Xiaomi Poco X7 Pro 512GB",
+    "preco": "R$ 2.700,00",
+    "link": "https://meli.la/1xeuJsC",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_685330-MLA99908413809_112025-F.jpg",
+    "postado_em": "2026-12-10 12:00"
+  },
+  {
+    "numero": 59,
+    "label": "Achado #59",
+    "nome": "Placa de Vídeo Zotac RTX 5060 Twin Edge 8GB GDDR7",
+    "preco": "R$ 3.399,33",
+    "link": "https://meli.la/1TM53Kg",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_980986-MLA99925899181_112025-F.jpg",
+    "postado_em": "2026-12-09 19:00"
+  },
+  {
+    "numero": 58,
+    "label": "Achado #58",
+    "nome": "Perfume Masculino Armani Stronger With You 100ml",
+    "preco": "R$ 499,99",
+    "link": "https://meli.la/1aSRJJS",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_989114-MLA100252066188_122025-F.jpg",
+    "postado_em": "2026-12-09 12:00"
+  },
+  {
+    "numero": 57,
+    "label": "Achado #57",
+    "nome": "Smart TV Samsung 50 Polegadas Mini LED 4K",
+    "preco": "R$ 2.599,90",
+    "link": "https://meli.la/2FRHTHX",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_829406-MLA116062248430_092026-F.jpg",
+    "postado_em": "2026-12-08 19:00"
+  },
+  {
+    "numero": 56,
+    "label": "Achado #56",
+    "nome": "Caixa de Som JBL Flip 6 30W",
+    "preco": "R$ 699,90",
+    "link": "https://meli.la/2gKBrue",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_771012-MLA96144739013_102025-F.jpg",
+    "postado_em": "2026-12-08 12:00"
+  },
+  {
+    "numero": 55,
+    "label": "Achado #55",
+    "nome": "Celular Samsung Galaxy A56 5G 128GB",
+    "preco": "R$ 2.299,00",
+    "link": "https://meli.la/1jCUgY8",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_638445-MLA100187155155_122025-F.jpg",
+    "postado_em": "2026-12-07 19:00"
+  },
+  {
+    "numero": 54,
+    "label": "Achado #54",
+    "nome": "Micro-ondas Mondial 21 Litros Espelhado",
+    "preco": "R$ 469,00",
+    "link": "https://meli.la/2bGCAXc",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_670145-MLA99522604874_122025-F.jpg",
+    "postado_em": "2026-12-07 12:00"
+  },
+  {
+    "numero": 53,
+    "label": "Achado #53",
+    "nome": "Console Xbox Series S 512GB",
+    "preco": "R$ 4.767,93",
+    "link": "https://meli.la/1LLDVyL",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_707152-MLA97219263829_112025-F.jpg",
+    "postado_em": "2026-12-06 19:00"
+  },
+  {
+    "numero": 52,
+    "label": "Achado #52",
+    "nome": "Ventilador de Coluna Arno 40cm 6 Pás",
+    "preco": "R$ 299,00",
+    "link": "https://meli.la/13CT5ye",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_751745-MLA99477917668_112025-F.jpg",
+    "postado_em": "2026-12-06 12:00"
+  },
+  {
+    "numero": 51,
+    "label": "Achado #51",
+    "nome": "Echo Dot 5ª Geração com Alexa",
+    "preco": "R$ 349,25",
+    "link": "https://meli.la/2GVwFeL",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_979617-MLA107442487639_022026-F.jpg",
+    "postado_em": "2026-12-05 19:00"
+  },
+  {
+    "numero": 50,
+    "label": "Achado #50",
+    "nome": "Kit 2 Refletores Solares LED com Sensor",
+    "preco": "R$ 173,88",
+    "link": "https://meli.la/2vZyaPT",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_795046-MLA117628923954_102026-F.jpg",
+    "postado_em": "2026-12-05 12:00"
+  },
+  {
+    "numero": 49,
+    "label": "Achado #49",
+    "nome": "Apple iPhone 15 256GB",
+    "preco": "R$ 4.350,47",
+    "link": "https://meli.la/1HKqQbh",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_841858-MLA95934002967_102025-F.jpg",
+    "postado_em": "2026-12-04 19:00"
+  },
+  {
+    "numero": 48,
+    "label": "Achado #48",
+    "nome": "Perfume Feminino Natura Ilía 50ml",
+    "preco": "R$ 117,94",
+    "link": "https://meli.la/2J3e4P3",
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_913389-MLA84537447686_052025-F.jpg",
+    "postado_em": "2026-12-04 12:00"
+  },
+  {
     "numero": 47,
     "label": "Achado #47",
     "nome": "Jogo de Panelas Tramontina Turim Antiaderente 10 Peças",
